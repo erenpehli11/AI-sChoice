@@ -11,7 +11,7 @@ zemin kat kullanımı **birebir** doğru olsun.
 | **Wikidata** | Simge yapılar: tür, kat, yükseklik, yapım yılı, mimar, tescil, fotoğraf | ✅ Çekildi | 1.737 öğe, 669'u fotoğraflı |
 | **KartaView** | Sokak seviyesi fotoğraf (konum, yön, tarih) | ✅ Meta veri çekildi | Sadece 158 fotoğraf (çoğu 2017). Zayıf kaynak |
 | **Wikimedia Commons** | Konum etiketli fotoğraflar (binlerce) | ⏳ Yavaş ilerliyor | Sunucu bu bulut IP'sine hız sınırı uyguluyor (her istekte ~50 sn bekletiyor) |
-| **OpenStreetMap (Overpass)** | Ağaç, aydınlatma, bank, mağaza etiketleri, bina parçaları | ⏳ Deneniyor | Ana sunucu bağlantıyı kesiyor; yansının bazı sunucuları bozuk. OSM bina geometrisi zaten Overture'da var |
+| **OpenStreetMap (Overpass)** | Bina etiketleri, ağaç, bank, durak, merdiven, yaya yolu, mağaza etiketleri | ✅ Çekildi (Haziran 2026 kopyası) | 63.086 öğe (`data/osm/besiktas_osm.json.gz`): 664 ağaç, 765 durak, 765 merdiven, 192 bank, 438 restoran, 416 kafe |
 | **İBB 3B İstanbul** (3bistanbul.ibb.gov.tr) | Uçaktan fotogrametrik, **dokulu** 3B mesh (I3S IntegratedMesh, JPEG doku), tüm şehir. Gerçek yükseklik + gerçek cephe rengi | ❌ Bu makineden erişilemiyor | Sunucu yurt dışı bağlantıyı kesiyor (büyük ihtimalle Türkiye dışı IP engeli) |
 | **İBB LOD2 CityGML** | ~1,4 milyon bina, çatı biçimiyle 3B model | ❌ Ücretli ürün / başvuru | İBB Harita Müdürlüğü fiyat listesinde |
 | **İBB Açık Veri** (data.ibb.gov.tr) | Mahalle bazlı bina sayıları, kat grupları (2017) | ❌ Bağlantı kesiliyor | Aynı engel |
@@ -24,6 +24,7 @@ zemin kat kullanımı **birebir** doğru olsun.
 Beşiktaş'taki 13.256 binanın:
 - yalnızca **%1,4**'ünde kat sayısı, **%0,3**'ünde yükseklik var,
 - cephe rengi sadece **3** binada var.
+- OSM'nin kendisinde de durum aynı: kutu içindeki 38.918 OSM binasının %2,6'sında kat, %0,1'inde renk var.
 
 Bu yüzden "her bina birebir" hedefi için kat ve renk bilgisini **görsel kaynaktan** çıkarmak zorundayız.
 En verimli iki kaynak:

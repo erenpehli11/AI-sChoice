@@ -19,7 +19,8 @@ konumu, tabanı, kat sayısı, yüksekliği, cephe rengi, çatısı ve zemin kat
 | `data/inventory/buildings.csv` | Aynısı, geometrisiz tablo |
 | `data/inventory/places.csv` | İlçedeki 12.798 işletme/mekân ve bağlı olduğu bina |
 | `data/inventory/summary_mahalle.csv` | Mahalle özetleri |
-| `data/wikidata/`, `data/kartaview/`, `data/commons/`, `data/osm/` | Kaynak katalogları |
+| `data/wikidata/`, `data/kartaview/`, `data/commons/`, `data/osm/besiktas_osm.json.gz` | Kaynak katalogları |
+| `scripts/07_ibb_mesh_measure.py` | İBB 3B mesh indirildiğinde her bina için yükseklik, kat tahmini, cephe/zemin kat/çatı rengi ölçer |
 | `docs/KAYNAKLAR.md` | Tüm kaynaklar, erişim durumu, lisanslar, sonraki adımlar |
 
 ## Bina kaydı alanları (`buildings.geojson` → properties)
